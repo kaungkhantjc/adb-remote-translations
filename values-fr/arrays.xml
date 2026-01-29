@@ -1,0 +1,33 @@
+<resources>
+    <!-- App Theme Preference -->
+    <string-array name="theme_entries">
+        <item>Système</item>
+        <item>Clair</item>
+        <item>Sombre</item>
+    </string-array>
+
+    <!-- Language Preference -->
+    <string-array name="language_entries">
+        <item>English</item>
+        <item>Français</item>
+        <item>Myanmar</item>
+    </string-array>
+
+    <string-array name="root_folder_types">
+        <item>Stockage interne</item>
+        <item>Chemin personnalisé</item>
+    </string-array>
+
+    <string-array name="apps_in_search_entries">
+        <item>Toutes les applications</item>
+        <item>Applications utilisateur</item>
+        <item>Applications système</item>
+    </string-array>
+
+    <string-array name="btn_control_mode_entries">
+        <item>Socket ADB (rapide)</item>
+        <item>ADB binaire (stable)</item>
+        <item>Serveur ADB (alternative)</item>
+    </string-array>
+
+</resources>
